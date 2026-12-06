@@ -4,6 +4,14 @@
 
 Building skills today, creating opportunities tomorrow.
 
-## 🔥 GitHub Activity Dashboard
+# 📊 GitHub Contributions
 
-![GitHub Dashboard](https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=shiva-sinha1610&theme=windows)
+<p align="center">
+  <img src="https://ghchart.rshah.org/409ba5/shiva-sinha1610" alt="GitHub Contribution Graph" width="100%" />
+</p>
+
+# 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=shiva-sinha1610&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="100%" />
+</p>
