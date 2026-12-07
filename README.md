@@ -1,66 +1,72 @@
-Hi, I'm Shiva Sinha 👋
+Shiva Sinha
 
-2nd Year CSE Student | C++ Developer | DSA Learner
+CSE Undergraduate | C++ Developer | DSA Learner
 
 Building skills today, creating opportunities tomorrow.
 
 ---
 
-🚀 About Me
+About Me
 
-- 🎓 B.Tech Computer Science & Engineering Student
-- 💻 Interested in C++ Development and Data Structures & Algorithms
-- 🧠 Improving problem-solving and logical thinking
-- 🔨 Learning by building practical projects
-- 📈 Focused on consistent coding and professional growth
+- B.Tech Computer Science & Engineering student
+- Focused on C++ programming and problem solving
+- Learning Data Structures & Algorithms
+- Building practical projects and improving coding skills
+- Interested in Software Development Internships
 
-🛠️ Technical Skills
+Technical Skills
 
-Category| Skills
+Category| Technologies
 Programming| C++
-Core Concepts| OOP, Functions, Pointers, Arrays
-Problem Solving| Logic Building, DSA Learning
-Developer Tools| VS Code, Git, GitHub
+Core Concepts| OOP, Pointers, Functions, Arrays
+Problem Solving| Logic Building, DSA
+Tools| VS Code, Git, GitHub
 
-📂 Featured Projects
+Featured Projects
 
-Project| Description| Status
-"Virtual Work Internship" (https://github.com/shiva-sinha1610/Virtual-Work-Internship)| Practical C++ projects including Calculator and Number Guessing Game| 🟢 Active
-"CodeToCareer" (https://github.com/shiva-sinha1610/CodeToCareer)| Coding journey focused on C++, DSA and real-world projects| 🟢 Active
-
-📚 Currently Learning
+<table>
+  <tr>
+    <th>Project</th>
+    <th>Description</th>
+    <th>Status</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shiva-sinha1610/Virtual-Work-Internship"><b>Virtual Work Internship</b></a></td>
+    <td>C++ practical projects: Calculator and Number Guessing Game</td>
+    <td>Completed projects: 2</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shiva-sinha1610/CodeToCareer"><b>CodeToCareer</b></a></td>
+    <td>C++ coding journey, DSA practice and problem solving</td>
+    <td>Active</td>
+  </tr>
+</table>Currently Learning
 
 - Data Structures & Algorithms
-- Advanced C++ Programming
+- Advanced C++
 - Object-Oriented Programming
 - Problem Solving
-- Git and GitHub Workflow
+- Writing clean and maintainable code
 
-📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shiva-sinha1610&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiva-sinha1610&layout=compact&theme=tokyonight&hide_border=true" height="160" />
-</p>🔥 Contribution Streak
+GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=shiva-sinha1610&theme=tokyonight&hide_border=true" width="80%" />
-</p>🎯 My Goals
+  <img src="https://streak-stats.demolab.com/?user=shiva-sinha1610&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Contribution Streak"/>
+</p>Goals
 
-- Build strong DSA fundamentals.
-- Complete practical C++ projects.
-- Maintain consistent GitHub contributions.
-- Prepare for software development internships.
-- Become a confident problem solver.
+- Strengthen DSA fundamentals
+- Build 6 practical C++ projects
+- Maintain consistent coding activity
+- Prepare for software engineering internships
 
-🤝 Connect With Me
+Connect
 
-<p align="left">
+<p>
   <a href="https://github.com/shiva-sinha1610">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub Profile"/>
   </a>
 </p>---
 
 <p align="center">
-  **Learning | Building | Improving | Repeating 🚀**
+  <b>LEARN • BUILD • IMPROVE</b>
 </p>
