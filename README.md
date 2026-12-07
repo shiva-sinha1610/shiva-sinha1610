@@ -49,10 +49,16 @@ Featured Projects
 - Writing clean and maintainable code
 
 
-📅 Contribution Activity
+
+
+<h2>📅 GitHub Contribution Graph</h2>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/409ba5/shiva-sinha1610" alt="GitHub Contribution Graph" width="100%"/>
+  <img
+    src="https://ghchart.rshah.org/409ba5/shiva-sinha1610"
+    alt="GitHub Contributions"
+    width="100%"
+  />
 </p>
 
 GitHub Contribution Streak
