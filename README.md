@@ -48,6 +48,13 @@ Featured Projects
 - Problem Solving
 - Writing clean and maintainable code
 
+
+📅 Contribution Activity
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/409ba5/shiva-sinha1610" alt="GitHub Contribution Graph" width="100%"/>
+</p>
+
 GitHub Contribution Streak
 
 <p align="center">
