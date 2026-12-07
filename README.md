@@ -2,28 +2,24 @@ Shiva Sinha
 
 CSE Undergraduate | C++ Developer | DSA Learner
 
-Building skills today, creating opportunities tomorrow.
+Building skills today, creating opportunities tomorrow
 
 
+<h2>📅 GitHub Contribution Graph</h2>
 
-<table>
-  <tr>
-    <th>Project</th>
-    <th>Description</th>
-    <th>Status</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/shiva-sinha1610/Virtual-Work-Internship"><b>Virtual Work Internship</b></a></td>
-    <td>C++ practical projects: Calculator and Number Guessing Game</td>
-    <td>Completed projects: 2</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/shiva-sinha1610/CodeToCareer"><b>CodeToCareer</b></a></td>
-    <td>C++ coding journey, DSA practice and problem solving</td>
-    <td>Active</td>
-  </tr>
-</table>Currently Learning
+<p align="center">
+  <img
+    src="https://ghchart.rshah.org/409ba5/shiva-sinha1610"
+    alt="GitHub Contributions"
+    width="100%"
+  />
+</p>
 
+GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=shiva-sinha1610&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Contribution Streak"/>
+</p>Goals
 
 ---
 
@@ -53,22 +49,6 @@ Featured Projects
 
 
 
-
-<h2>📅 GitHub Contribution Graph</h2>
-
-<p align="center">
-  <img
-    src="https://ghchart.rshah.org/409ba5/shiva-sinha1610"
-    alt="GitHub Contributions"
-    width="100%"
-  />
-</p>
-
-GitHub Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=shiva-sinha1610&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Contribution Streak"/>
-</p>Goals
 
 - Strengthen DSA fundamentals
 - Build 6 practical C++ projects
