@@ -4,6 +4,27 @@ CSE Undergraduate | C++ Developer | DSA Learner
 
 Building skills today, creating opportunities tomorrow.
 
+
+
+<table>
+  <tr>
+    <th>Project</th>
+    <th>Description</th>
+    <th>Status</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shiva-sinha1610/Virtual-Work-Internship"><b>Virtual Work Internship</b></a></td>
+    <td>C++ practical projects: Calculator and Number Guessing Game</td>
+    <td>Completed projects: 2</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/shiva-sinha1610/CodeToCareer"><b>CodeToCareer</b></a></td>
+    <td>C++ coding journey, DSA practice and problem solving</td>
+    <td>Active</td>
+  </tr>
+</table>Currently Learning
+
+
 ---
 
 About Me
@@ -23,24 +44,6 @@ Problem Solving| Logic Building, DSA
 Tools| VS Code, Git, GitHub
 
 Featured Projects
-
-<table>
-  <tr>
-    <th>Project</th>
-    <th>Description</th>
-    <th>Status</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/shiva-sinha1610/Virtual-Work-Internship"><b>Virtual Work Internship</b></a></td>
-    <td>C++ practical projects: Calculator and Number Guessing Game</td>
-    <td>Completed projects: 2</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/shiva-sinha1610/CodeToCareer"><b>CodeToCareer</b></a></td>
-    <td>C++ coding journey, DSA practice and problem solving</td>
-    <td>Active</td>
-  </tr>
-</table>Currently Learning
 
 - Data Structures & Algorithms
 - Advanced C++
