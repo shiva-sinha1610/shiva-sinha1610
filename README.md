@@ -39,22 +39,6 @@ Core Concepts| OOP, Pointers, Functions, Arrays
 Problem Solving| Logic Building, DSA
 Tools| VS Code, Git, GitHub
 
-Featured Projects
-
-- Data Structures & Algorithms
-- Advanced C++
-- Object-Oriented Programming
-- Problem Solving
-- Writing clean and maintainable code
-
-
-
-
-- Strengthen DSA fundamentals
-- Build 6 practical C++ projects
-- Maintain consistent coding activity
-- Prepare for software engineering internships
-
 Connect
 
 <p>
